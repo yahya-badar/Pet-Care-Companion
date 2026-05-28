@@ -1,0 +1,32 @@
+# Compiled Java classes — never upload these
+out/
+*.class
+Main.class
+
+# JAR build output (keep the source, not the binary)
+*.jar
+!lib/mysql-connector-j-9.3.0.jar
+
+# IDE project files
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials — NEVER upload DB passwords
+db_config.properties
+secrets.properties
+
+# Logs
+*.log
+
+# NetBeans / Eclipse build
+build/
+dist/
+nbproject/private/
